@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SeaTalk Pilot</string>
+
+    <!-- Layout -->
+    <string name="starting">starting…</string>
+    <string name="rescan">Scan</string>
+    <string name="label_course">COURSE</string>
+    <string name="label_heading">HEADING</string>
+    <string name="label_rudder">RUDDER</string>
+    <string name="hint_auto">Long press AUTO to engage the pilot.</string>
+    <string name="key_auto">AUTO\n(long press)</string>
+    <string name="key_tack_port">◀ TACK PORT\n(long press)</string>
+    <string name="key_tack_stbd">TACK STBD ▶\n(long press)</string>
+    <string name="log_hidden">▸ Log</string>
+    <string name="log_shown">▾ Log</string>
+
+    <!-- Messages -->
+    <string name="hold_auto">Hold AUTO to engage the pilot.</string>
+    <string name="hold_tack">Hold to tack: the pilot turns the course by 70° at once.</string>
+    <string name="need_bt_permission">Without the Bluetooth permission the app cannot reach the ESP32.</string>
+    <string name="not_connected">Not connected to the ESP32: key not sent.</string>
+    <string name="ble_write_failed">Bluetooth send failed, try again.</string>
+    <string name="sending">%1$s: sending…</string>
+    <string name="key_generic">Key</string>
+    <string name="sent_waiting">%1$s sent, waiting for the pilot…</string>
+    <string name="confirmed">✓ %1$s</string>
+    <string name="alert">⚠ Pilot: expected effect not seen. %1$s</string>
+    <string name="refused">Refused: %1$s</string>
+    <string name="aborted">Send failed: %1$s</string>
+    <string name="standby_resend">STANDBY not applied by the pilot, sending again: %1$s</string>
+    <string name="button_pressed">Standby button on the module pressed.</string>
+    <string name="not_paired">Command not delivered: the phone must be paired with the module PIN.</string>
+    <string name="no_reply">No reply from the module. Check the pilot head.</string>
+    <string name="no_pilot_data">NO PILOT DATA</string>
+    <string name="rudder_stbd">%1$d° stbd</string>
+    <string name="rudder_port">%1$d° port</string>
+
+    <!-- Connection status -->
+    <string name="st_connected_module">Connected to the SeaTalk module</string>
+    <string name="st_bt_off">Bluetooth off</string>
+    <string name="st_bt_off_detail">Bluetooth off: %1$s</string>
+    <string name="st_no_bt_hw">no Bluetooth on this phone</string>
+    <string name="st_bt_disabled">Bluetooth disabled</string>
+    <string name="st_scan_failed">scan failed (code %1$d)</string>
+    <string name="st_scanning">looking for the ESP32…</string>
+    <string name="st_not_found">ESP32 not found (powered? in range?)</string>
+    <string name="st_connecting">connecting…</string>
+    <string name="st_preparing">connected, setting up…</string>
+    <string name="st_retry">disconnected, retrying…</string>
+    <string name="st_not_seatalk">not the SeaTalk ESP32, scanning again</string>
+    <string name="st_connected">connected</string>
+    <string name="st_subscribe_refused">subscription refused (code %1$d)</string>
+    <!-- Pilot alarms (tokens sent by the firmware, see lib/seatalk/src/seatalk_alarms.h) -->
+    <string name="alarm_title">⚠ PILOT ALARM</string>
+    <string name="alarm_unconfirmed">%1$s (meaning not confirmed)</string>
+    <string name="alarm_DRIVE_STOPPED">DRIVE STOPPED: the drive unit does not move. Take the helm.</string>
+    <string name="alarm_AUTO_REL_ERROR">auto release error</string>
+    <string name="alarm_OFF_COURSE">off course</string>
+    <string name="alarm_WIND_SHIFT">wind shift</string>
+    <string name="alarm_NO_DATA">NO DATA: the pilot has no navigation data (Track).</string>
+    <string name="alarm_LARGE_XTE">large cross track error</string>
+    <string name="alarm_AUTO_REL">auto release</string>
+    <string name="alarm_CALIBRATION_REQUIRED">CALIBRATION REQUIRED: calibrate the compass/pilot.</string>
+    <string name="alarm_head_text">Pilot head shows: %1$s</string>
+    <string name="alarm_unknown">unknown alarm %1$s</string>
+    <string name="alarm_tap_to_mute">(tap to mute the sound)</string>
+    <string name="alarm_muted">(sound muted)</string>
+</resources>

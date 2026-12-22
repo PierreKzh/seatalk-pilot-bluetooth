@@ -1,0 +1,23 @@
+# PlatformIO
+.pio/
+.vscode/
+# Local settings (BLE PIN, name): see platformio.ini
+local*.ini
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Misc
+.DS_Store
+*.swp
+.idea/
+
+# Android release signing: NEVER commit, NEVER lose (back them up)
+android/keystore.properties

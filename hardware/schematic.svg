@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="700" viewBox="0 0 1060 700" font-family="Helvetica, Arial, sans-serif">
+<style>
+.bg{fill:#fff}
+.w{fill:none;stroke:#222;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.r{fill:#fff;stroke:#222;stroke-width:2}
+.q{fill:none;stroke:#222;stroke-width:1.5}
+.bar{stroke:#222;stroke-width:4}
+.fill{fill:#222}
+.dot{fill:#222}
+.box{fill:#f4f6fa;stroke:#222;stroke-width:2}
+.zone{fill:none;stroke:#99a;stroke-width:1.2;stroke-dasharray:6 5}
+.t{font-size:14px;fill:#222}
+.n{font-weight:bold}
+.s{font-size:12px;fill:#555}
+.h{font-size:15px;font-weight:bold;fill:#4a5a7a}
+.p{font-size:13px;fill:#222}
+.title{font-size:20px;font-weight:bold;fill:#222}
+.v12{stroke:#c0392b}.data{stroke:#c8a200}
+</style>
+<rect class="bg" width="1060" height="700"/>
+<text class="title" x="20" y="30" text-anchor="start">SeaTalk 1 ↔ ESP32-C3 SuperMini interface</text>
+<rect class="zone" x="262" y="45" width="280" height="130" rx="8"/>
+<text class="h" x="270" y="167" text-anchor="start">POWER</text>
+<rect class="zone" x="330" y="195" width="370" height="185" rx="8"/>
+<text class="h" x="338" y="215" text-anchor="start">READ (bus → GPIO4, inverted)</text>
+<rect class="zone" x="330" y="395" width="370" height="200" rx="8"/>
+<text class="h" x="338" y="587" text-anchor="start">WRITE (GPIO10 → bus)</text>
+<rect class="box" x="20" y="55" width="70" height="510" rx="6"/>
+<text class="t n" x="55" y="600" text-anchor="middle">J2</text>
+<text class="s" x="55" y="616" text-anchor="middle">SeaTalk bus</text>
+<circle class="q" cx="90" cy="80" r="5"/>
+<text class="t" x="28" y="76" text-anchor="start"><tspan class="n">+12V</tspan></text>
+<text class="s" x="28" y="92" text-anchor="start">red</text>
+<circle class="q" cx="90" cy="300" r="5"/>
+<text class="t" x="28" y="296" text-anchor="start"><tspan class="n">DATA</tspan></text>
+<text class="s" x="28" y="312" text-anchor="start">yellow</text>
+<circle class="q" cx="90" cy="520" r="5"/>
+<text class="t" x="28" y="516" text-anchor="start"><tspan class="n">GND</tspan></text>
+<text class="s" x="28" y="532" text-anchor="start">shield</text>
+<polyline class="w v12" points="95,80 310,80"/>
+<circle class="dot" cx="200" cy="80" r="4"/>
+<polyline class="w" points="200,80 200,165.0"/>
+<polyline class="w" points="200,215.0 200,300"/>
+<rect class="r" x="191" y="165.0" width="18" height="50"/>
+<text class="t" x="184" y="188.0" text-anchor="end"><tspan class="n">R6</tspan></text>
+<text class="t" x="184" y="205.0" text-anchor="end">10k</text>
+<text class="s" x="184" y="222" text-anchor="end">pull-up</text>
+<polyline class="w data" points="95,300 200,300"/>
+<polyline class="w data" points="200,300 380,300"/>
+<circle class="dot" cx="200" cy="300" r="4"/>
+<circle class="dot" cx="260" cy="300" r="4"/>
+<text class="s" x="110" y="292" text-anchor="start">DATA</text>
+<polyline class="w" points="95,520 130,520"/>
+<polyline class="w" points="130,520 130,530"/>
+<line class="w" x1="116" y1="530" x2="144" y2="530"/>
+<line class="w" x1="121" y1="535" x2="139" y2="535"/>
+<line class="w" x1="126" y1="540" x2="134" y2="540"/>
+<rect class="box" x="310" y="60" width="110" height="80" rx="4"/>
+<text class="t n" x="365" y="88" text-anchor="middle">LM2596</text>
+<text class="s" x="365" y="104" text-anchor="middle">buck, set to</text>
+<text class="s" x="365" y="118" text-anchor="middle">5.8 V</text>
+<text class="s" x="314" y="76" text-anchor="start">IN+</text>
+<text class="s" x="314" y="130" text-anchor="start">IN−</text>
+<text class="s" x="416" y="76" text-anchor="end">OUT+</text>
+<text class="s" x="416" y="130" text-anchor="end">OUT−</text>
+<polyline class="w" points="310,125 285,125"/>
+<polyline class="w" points="285,125 285,135"/>
+<line class="w" x1="271" y1="135" x2="299" y2="135"/>
+<line class="w" x1="276" y1="140" x2="294" y2="140"/>
+<line class="w" x1="281" y1="145" x2="289" y2="145"/>
+<polyline class="w" points="420,125 448,125"/>
+<polyline class="w" points="448,125 448,135"/>
+<line class="w" x1="434" y1="135" x2="462" y2="135"/>
+<line class="w" x1="439" y1="140" x2="457" y2="140"/>
+<line class="w" x1="444" y1="145" x2="452" y2="145"/>
+<polyline class="w" points="420,80 470,80"/>
+<polygon class="r" points="470,68 470,92 492,80"/>
+<line class="bar" x1="494" y1="67" x2="494" y2="93" style="stroke-width:3"/>
+<polyline class="w" points="494,80 720,80"/>
+<text class="t" x="482" y="60" text-anchor="middle"><tspan class="n">D1</tspan> 1N4007</text>
+<text class="s" x="440" y="100" text-anchor="start">5.8 V</text>
+<text class="s" x="640" y="72" text-anchor="start">≈5.0 V</text>
+<rect class="box" x="720" y="55" width="150" height="510" rx="6"/>
+<text class="t n" x="795" y="300" text-anchor="middle">ESP32-C3</text>
+<text class="s" x="795" y="318" text-anchor="middle">SuperMini</text>
+<text class="p" x="728" y="85" text-anchor="start">5V</text>
+<text class="p" x="728" y="135" text-anchor="start">GND</text>
+<text class="p" x="728" y="185" text-anchor="start">3V3</text>
+<text class="p" x="728" y="255" text-anchor="start">GPIO4  RX</text>
+<text class="p" x="728" y="455" text-anchor="start">GPIO10 TX</text>
+<text class="p" x="862" y="185" text-anchor="end">GPIO1  LED</text>
+<text class="p" x="862" y="405" text-anchor="end">GPIO3  BTN</text>
+<polyline class="w" points="720,130 700,130"/>
+<polyline class="w" points="700,130 700,140"/>
+<line class="w" x1="686" y1="140" x2="714" y2="140"/>
+<line class="w" x1="691" y1="145" x2="709" y2="145"/>
+<line class="w" x1="696" y1="150" x2="704" y2="150"/>
+<polyline class="w" points="380,300 400.0,300"/>
+<polyline class="w" points="450.0,300 470,300"/>
+<rect class="r" x="400.0" y="291" width="50" height="18"/>
+<text class="t" x="425.0" y="284" text-anchor="middle"><tspan class="n">R1</tspan> 100k</text>
+<circle class="dot" cx="490" cy="300" r="4"/>
+<polyline class="w" points="470,300 512,300"/>
+<polyline class="w" points="490,300 490,302.5"/>
+<polyline class="w" points="490,352.5 490,355"/>
+<rect class="r" x="481" y="302.5" width="18" height="50"/>
+<text class="t" x="474" y="325.5" text-anchor="end"><tspan class="n">R2</tspan></text>
+<text class="t" x="474" y="342.5" text-anchor="end">22k</text>
+<polyline class="w" points="490,355 490,365"/>
+<line class="w" x1="476" y1="365" x2="504" y2="365"/>
+<line class="w" x1="481" y1="370" x2="499" y2="370"/>
+<line class="w" x1="486" y1="375" x2="494" y2="375"/>
+<circle class="q" cx="538" cy="300" r="26"/>
+<line class="bar" x1="528" y1="285" x2="528" y2="315"/>
+<polyline class="w" points="528,293 552,278"/>
+<polyline class="w" points="552,278 552,260"/>
+<polyline class="w" points="528,307 552,322"/>
+<polyline class="w" points="552,322 552,340"/>
+<polygon class="fill" points="552,322 542.0,321.0 546.8,313.4"/>
+<text class="t" x="572" y="305" text-anchor="start"><tspan class="n">Q1</tspan></text>
+<text class="s" x="572" y="321" text-anchor="start">NPN</text>
+<polyline class="w" points="552,260 552,250 720,250"/>
+<circle class="dot" cx="640" cy="250" r="4"/>
+<polyline class="w" points="720,180 640,180"/>
+<polyline class="w" points="640,180 640,190.0"/>
+<polyline class="w" points="640,240.0 640,250"/>
+<rect class="r" x="631" y="190.0" width="18" height="50"/>
+<text class="t" x="656" y="213.0" text-anchor="start"><tspan class="n">R3</tspan></text>
+<text class="t" x="656" y="230.0" text-anchor="start">10k</text>
+<polyline class="w" points="552,340 552,350"/>
+<line class="w" x1="538" y1="350" x2="566" y2="350"/>
+<line class="w" x1="543" y1="355" x2="561" y2="355"/>
+<line class="w" x1="548" y1="360" x2="556" y2="360"/>
+<circle class="q" cx="530" cy="470" r="26"/>
+<line class="bar" x1="540" y1="455" x2="540" y2="485"/>
+<polyline class="w" points="540,463 516,448"/>
+<polyline class="w" points="516,448 516,430"/>
+<polyline class="w" points="540,477 516,492"/>
+<polyline class="w" points="516,492 516,510"/>
+<polygon class="fill" points="516,492 521.2,483.4 526.0,491.0"/>
+<text class="t" x="496" y="475" text-anchor="end"><tspan class="n">Q2</tspan></text>
+<text class="s" x="496" y="491" text-anchor="end">NPN</text>
+<circle class="dot" cx="600" cy="470" r="4"/>
+<polyline class="w" points="556,470 620,470"/>
+<polyline class="w" points="620,470 645.0,470"/>
+<polyline class="w" points="695.0,470 720,470"/>
+<rect class="r" x="645.0" y="461" width="50" height="18"/>
+<text class="t" x="670.0" y="454" text-anchor="middle"><tspan class="n">R4</tspan> 1k</text>
+<polyline class="w" points="600,470 600,482.5"/>
+<polyline class="w" points="600,532.5 600,545"/>
+<rect class="r" x="591" y="482.5" width="18" height="50"/>
+<text class="t" x="616" y="505.5" text-anchor="start"><tspan class="n">R5</tspan></text>
+<text class="t" x="616" y="522.5" text-anchor="start">10k</text>
+<polyline class="w" points="600,545 600,555"/>
+<line class="w" x1="586" y1="555" x2="614" y2="555"/>
+<line class="w" x1="591" y1="560" x2="609" y2="560"/>
+<line class="w" x1="596" y1="565" x2="604" y2="565"/>
+<polyline class="w" points="516,510 516,520"/>
+<line class="w" x1="502" y1="520" x2="530" y2="520"/>
+<line class="w" x1="507" y1="525" x2="525" y2="525"/>
+<line class="w" x1="512" y1="530" x2="520" y2="530"/>
+<polyline class="w" points="516,430 516,420 420,420"/>
+<polyline class="w data" points="420,420 260,420 260,300"/>
+<polyline class="w" points="870,180 890,180"/>
+<polyline class="w" points="890,180 920.0,180"/>
+<polyline class="w" points="970.0,180 1000,180"/>
+<rect class="r" x="920.0" y="171" width="50" height="18"/>
+<text class="t" x="945.0" y="164" text-anchor="middle"><tspan class="n">R7</tspan> 330</text>
+<polyline class="w" points="1000,180 1020,180 1020,215"/>
+<polygon class="r" points="1008,215 1032,215 1020,235"/>
+<line class="bar" x1="1007" y1="236" x2="1033" y2="236" style="stroke-width:3"/>
+<line class="w" x1="1036" y1="218" x2="1048" y2="210" style="stroke-width:1.5"/>
+<polygon class="fill" points="1050,208 1043,209 1047,214"/>
+<line class="w" x1="1036" y1="228" x2="1048" y2="220" style="stroke-width:1.5"/>
+<polygon class="fill" points="1050,218 1043,219 1047,224"/>
+<text class="t" x="1000" y="230" text-anchor="end"><tspan class="n">LED</tspan></text>
+<polyline class="w" points="1020,236 1020,260"/>
+<polyline class="w" points="1020,260 1020,270"/>
+<line class="w" x1="1006" y1="270" x2="1034" y2="270"/>
+<line class="w" x1="1011" y1="275" x2="1029" y2="275"/>
+<line class="w" x1="1016" y1="280" x2="1024" y2="280"/>
+<polyline class="w" points="870,400 1020,400 1020,420"/>
+<circle class="q" cx="1020" cy="424" r="4" style="stroke-width:2"/><circle class="q" cx="1020" cy="456" r="4" style="stroke-width:2"/>
+<line class="w" x1="1032" y1="428" x2="1032" y2="452"/><line class="w" x1="1032" y1="440" x2="1044" y2="440"/>
+<text class="t" x="1012" y="444" text-anchor="end"><tspan class="n">SW</tspan></text>
+<text class="s" x="1012" y="460" text-anchor="end">Standby</text>
+<polyline class="w" points="1020,460 1020,480"/>
+<polyline class="w" points="1020,480 1020,490"/>
+<line class="w" x1="1006" y1="490" x2="1034" y2="490"/>
+<line class="w" x1="1011" y1="495" x2="1029" y2="495"/>
+<line class="w" x1="1016" y1="500" x2="1024" y2="500"/>
+<text class="s" x="110" y="640" text-anchor="start">All grounds are common: SeaTalk shield, LM2596 IN−/OUT−, ESP32 GND. A bad ground link causes intermittent read/write errors.</text>
+<text class="s" x="110" y="658" text-anchor="start">Q1, Q2: any small NPN (BC547, 2N2222, 2N3904…). R3 sets the GPIO4 level: no internal pull-up is used. The button uses the internal pull-up.</text>
+<text class="s" x="110" y="676" text-anchor="start">TX pin high → Q2 on → DATA pulled to 0 V. DATA high (~12 V) → Q1 on → GPIO4 low (inverted read). R6 is needed when the board is alone on the bus.</text>
+</svg>

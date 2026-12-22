@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pilote SeaTalk</string>
+
+    <string name="starting">démarrage…</string>
+    <string name="rescan">Rechercher</string>
+    <string name="label_course">CONSIGNE</string>
+    <string name="label_heading">CAP</string>
+    <string name="label_rudder">BARRE</string>
+    <string name="hint_auto">Appui long sur AUTO pour engager le pilote.</string>
+    <string name="key_auto">AUTO\n(appui long)</string>
+    <string name="key_tack_port">◀ VIRER BÂBORD\n(appui long)</string>
+    <string name="key_tack_stbd">VIRER TRIBORD ▶\n(appui long)</string>
+    <string name="log_hidden">▸ Journal</string>
+    <string name="log_shown">▾ Journal</string>
+
+    <string name="hold_auto">Maintenez AUTO appuyé pour engager le pilote.</string>
+    <string name="hold_tack">Maintenez appuyé pour virer : le pilote change le cap de 70° d\'un coup.</string>
+    <string name="need_bt_permission">Sans l\'autorisation Bluetooth, l\'appli ne peut pas joindre l\'ESP32.</string>
+    <string name="not_connected">Pas connecté à l\'ESP32 : touche non envoyée.</string>
+    <string name="ble_write_failed">Envoi Bluetooth impossible, réessayez.</string>
+    <string name="sending">%1$s : envoi…</string>
+    <string name="key_generic">Touche</string>
+    <string name="sent_waiting">%1$s envoyée, attente du pilote…</string>
+    <string name="confirmed">✓ %1$s</string>
+    <string name="alert">⚠ Pilote : effet non constaté. %1$s</string>
+    <string name="refused">Refusé : %1$s</string>
+    <string name="standby_resend">STANDBY non appliqué par le pilote, nouvel envoi : %1$s</string>
+    <string name="aborted">Échec d\'envoi : %1$s</string>
+    <string name="button_pressed">Bouton Standby du boîtier appuyé.</string>
+    <string name="not_paired">Commande non transmise : le téléphone doit être appairé avec le code PIN du module.</string>
+    <string name="no_reply">Pas de réponse du module. Vérifiez la tête du pilote.</string>
+    <string name="no_pilot_data">PAS DE DONNÉES PILOTE</string>
+    <string name="rudder_stbd">%1$d° Td</string>
+    <string name="rudder_port">%1$d° Bd</string>
+
+    <string name="st_connected_module">Connecté au module SeaTalk</string>
+    <string name="st_bt_off">Bluetooth arrêté</string>
+    <string name="st_bt_off_detail">Bluetooth arrêté : %1$s</string>
+    <string name="st_no_bt_hw">pas de Bluetooth sur ce téléphone</string>
+    <string name="st_bt_disabled">Bluetooth désactivé</string>
+    <string name="st_scan_failed">recherche impossible (code %1$d)</string>
+    <string name="st_scanning">recherche de l\'ESP32…</string>
+    <string name="st_not_found">ESP32 introuvable (allumé ? à portée ?)</string>
+    <string name="st_connecting">connexion…</string>
+    <string name="st_preparing">connecté, préparation…</string>
+    <string name="st_retry">déconnecté, nouvel essai…</string>
+    <string name="st_not_seatalk">ce n\'est pas l\'ESP32 SeaTalk, nouvelle recherche</string>
+    <string name="st_connected">connecté</string>
+    <string name="st_subscribe_refused">abonnement refusé (code %1$d)</string>
+    <!-- Alarmes du pilote -->
+    <string name="alarm_title">⚠ ALARME PILOTE</string>
+    <string name="alarm_unconfirmed">%1$s (sens non confirmé)</string>
+    <string name="alarm_DRIVE_STOPPED">DRIVE STOPPED : le vérin ne bouge pas. Reprends la barre.</string>
+    <string name="alarm_AUTO_REL_ERROR">erreur de désengagement auto</string>
+    <string name="alarm_OFF_COURSE">hors route</string>
+    <string name="alarm_WIND_SHIFT">saute de vent</string>
+    <string name="alarm_NO_DATA">NO DATA : le pilote n\'a pas de données de navigation (Track).</string>
+    <string name="alarm_LARGE_XTE">grand écart de route (XTE)</string>
+    <string name="alarm_AUTO_REL">désengagement auto</string>
+    <string name="alarm_CALIBRATION_REQUIRED">CALIBRATION REQUIRED : calibrage du compas / pilote à faire.</string>
+    <string name="alarm_head_text">La tête du pilote affiche : %1$s</string>
+    <string name="alarm_unknown">alarme inconnue %1$s</string>
+    <string name="alarm_tap_to_mute">(touche pour couper le son)</string>
+    <string name="alarm_muted">(son coupé)</string>
+</resources>
