@@ -16,6 +16,8 @@ It can run as the **only** head on the bus.
   <img src="hardware/photos/05-final-board.jpg" alt="Finished board: LM2596 buck converter, ESP32-C3 SuperMini, read/write transistors and Standby button" width="300">
   &nbsp;
   <img src="hardware/photos/04-installed-on-course-computer.jpg" alt="Board wired to the SeaTalk terminals of the course computer" width="300">
+  &nbsp;
+  <img src="hardware/photos/06-android-app.png" alt="Android app connected to the module, pilot in Standby" width="180">
 </p>
 
 <p align="center"><img src="hardware/schematic.png" alt="Schematic" width="900"></p>
@@ -259,6 +261,8 @@ whatever the client (app, terminal, USB):
 `android/` holds a small native app (Kotlin, minSdk 26 / Android 8). It needs no Google services
 and no third-party library.
 
+<p align="center"><img src="hardware/photos/06-android-app.png" alt="Android app (French UI) connected to the module, pilot in Standby, heading 280°" width="300"></p>
+
 - It finds the board by its BLE service UUID and remembers it.
 - It shows mode, course, heading and rudder, and greys out the keys the firmware would refuse.
 - **AUTO and the two Auto Tack keys need a long press.** STANDBY is always active.
@@ -353,7 +357,7 @@ test/test_seatalk/              Unity tests (pio test -e native)
 android/                        Android app (Kotlin)
 scripts/merge_firmware.py       builds the single-file firmware image (offset 0x0)
 hardware/schematic.svg          circuit diagram
-hardware/photos/                build photos
+hardware/photos/                build photos and app screenshot
 ```
 
 ## Known limitations / ideas
